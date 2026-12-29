@@ -36,10 +36,18 @@ public class NumericPromotion {
 
         byte urValue1 = 23; // int
         double urValue2 = 45.10; // double
-        
+
         // int , double => double
         double urResult = urValue1 + urValue2;
         System.out.println(urResult);
+
+        int exceedValue1 = 2_000_000_000; // 2 lit
+        int exceedValue2 = 2_000_000_000; // 1 lit
+
+        // 4_294_967_294 // max capacity of integer // 2 lit
+
+        long exccedResult = (long) exceedValue1 + exceedValue2;
+        System.out.println("exccedResult : " + exccedResult);
     }
 }
 
